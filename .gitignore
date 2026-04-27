@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Data logs (large files – store separately if needed)
+bota_sensor/examples/*.xlsx
+bota_sensor/examples/*.csv
+*.xlsx
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Arduino build artifacts
+*.elf
+*.hex
+build/

@@ -1,0 +1,13 @@
+# xArm Python SDK
+# This project depends on the xArm-Python-SDK by UFACTORY.
+# Install it directly from the official repository:
+#
+#   pip install xArm-Python-SDK
+#
+# Or clone and install manually:
+#   git clone https://github.com/xArm-Developer/xArm-Python-SDK.git
+#   cd xArm-Python-SDK
+#   python setup.py install
+#
+# The SDK is NOT bundled in this repo (it is a third-party dependency).
+# See: https://github.com/xArm-Developer/xArm-Python-SDK

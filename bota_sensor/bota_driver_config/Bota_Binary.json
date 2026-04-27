@@ -1,0 +1,34 @@
+{
+  "driver_config": {
+    "product_name": "BFT-MN2S-SER-ML",
+    "serial_number": "SN001282",
+    "communication_interface_name": "Bota_Binary",
+    "communication_interface_params": {
+      "com_port": "COM7",
+      "baudrate": 460800
+    },
+    "sensor_operation_params": {
+      "app_mode": 1,
+      "app_submode": 4,
+      "wrench_offset": {
+        "fx": 0,
+        "fy": 0,
+        "fz": 0,
+        "tx": 0,
+        "ty": 0,
+        "tz": 0
+      },
+      "temperature_coefficients": {
+        "fx": 0,
+        "fy": 0,
+        "fz": 0,
+        "tx": 0,
+        "ty": 0,
+        "tz": 0
+      }
+    },
+    "driver_operation_params": {
+      "low_cpu_usage_mode": true
+    }
+  }
+}
